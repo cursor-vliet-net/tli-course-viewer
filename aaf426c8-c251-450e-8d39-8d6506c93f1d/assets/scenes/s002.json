@@ -1,6 +1,6 @@
 {
   "id": "S002",
-  "title": "What's your name?",
+  "title": "What is your name?",
   "defaultDurationMs": 3200,
   "background": "media/backgrounds/classroom.png",
   "actors": {
@@ -76,7 +76,7 @@
       "lines": [
         {
           "speaker": "kru-sopheak",
-          "text": "Hello! What's your name?",
+          "text": "Hello! What is your name?",
           "translations": {
             "km": "សួស្តី! ឈ្មោះអ្វី?"
           },
@@ -222,7 +222,7 @@
       "lines": [
         {
           "speaker": "kru-sopheak",
-          "text": "What's your name?",
+          "text": "What is your name?",
           "translations": {
             "km": "ឈ្មោះអ្វី?"
           },
@@ -368,7 +368,7 @@
       "lines": [
         {
           "speaker": "bora",
-          "text": "What's your name?",
+          "text": "What is your name?",
           "translations": {
             "km": "ឈ្មោះអ្វី?"
           },
@@ -552,7 +552,7 @@
     "lipSync": false
   },
   "goalTargets": [
-    "What's your name?",
+    "What is your name?",
     "I am"
   ]
 }

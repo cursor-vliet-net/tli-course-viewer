@@ -17,7 +17,7 @@
       help: 'How this works',
       helpTitle: 'Record yourself',
       helpClose: 'Close',
-      helpBody: "You can record yourself and compare with the given pronunciation in the lesson. Try again until you're satisfied."
+      helpBody: "You can record yourself and compare with the given pronunciation in the lesson. Try again until you are satisfied."
     },
     km: {
       playOriginal: 'ស្តាប់',

@@ -345,7 +345,7 @@
       "lines": [
         {
           "speaker": "kru-sopheak",
-          "text": "What's your name?",
+          "text": "What is your name?",
           "translations": {
             "km": "ឈ្មោះអ្វី?"
           },
@@ -354,7 +354,66 @@
           "atMs": 0
         }
       ],
-      "durationMs": 2800
+      "durationMs": 2800,
+      "explanations": [
+        {
+          "id": "s001.short-forms",
+          "scope": "scene",
+          "leadMs": 1200,
+          "windowMs": 2800,
+          "durationMs": 12000,
+          "review": {
+            "km": "draft",
+            "cultural": "pending-khmer-native-review",
+            "contractionExample": true,
+            "note": "Professor role: ADR docs/adr/0001-professor-mordechai-role.md (one comment type per comment). Type: a language comparison of short forms (contractions). The short English form in this comment is the allowed exception. Khmer example: spoken អត់ for formal មិន. Needs native-speaker review (open item 38)."
+          },
+          "text": {
+            "en": "Oh, how interesting! In Khmer, people often say អត់ for មិន. In English, What is can become What's!",
+            "km": "អូ! គួរឱ្យចាប់អារម្មណ៍ណាស់! នៅភាសាខ្មែរ មនុស្សតែងតែនិយាយ អត់ ជំនួសឱ្យ មិន។ នៅភាសាអង់គ្លេស What is អាចក្លាយជា What's!"
+          },
+          "subtitles": {
+            "en": [
+              {
+                "atMs": 0,
+                "durationMs": 4000,
+                "text": "Oh, how interesting!"
+              },
+              {
+                "atMs": 4000,
+                "durationMs": 4000,
+                "text": "In Khmer, people often say អត់ for មិន."
+              },
+              {
+                "atMs": 8000,
+                "durationMs": 4000,
+                "text": "In English, What is can become What's!"
+              }
+            ],
+            "km": [
+              {
+                "atMs": 0,
+                "durationMs": 4000,
+                "text": "អូ! គួរឱ្យចាប់អារម្មណ៍ណាស់!"
+              },
+              {
+                "atMs": 4000,
+                "durationMs": 4000,
+                "text": "នៅភាសាខ្មែរ មនុស្សតែងតែនិយាយ អត់ ជំនួសឱ្យ មិន។"
+              },
+              {
+                "atMs": 8000,
+                "durationMs": 4000,
+                "text": "នៅភាសាអង់គ្លេស What is អាចក្លាយជា What's!"
+              }
+            ]
+          },
+          "audio": {
+            "en": null,
+            "km": null
+          }
+        }
+      ]
     },
     {
       "id": "5",
@@ -552,6 +611,6 @@
   "goalTargets": [
     "Hello",
     "My name is",
-    "What's your name?"
+    "What is your name?"
   ]
 }

@@ -154,7 +154,7 @@
       "lines": [
         {
           "speaker": "kru-sopheak",
-          "text": "Hello. What's your name?",
+          "text": "Hello. What is your name?",
           "translations": {
             "km": "សួស្តី។ ឈ្មោះអ្វី?"
           },
@@ -614,7 +614,7 @@
     "lipSync": false
   },
   "goalTargets": [
-    "What's your name?",
+    "What is your name?",
     "I am",
     "My name is",
     "Hello",
